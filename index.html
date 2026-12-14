@@ -77,6 +77,18 @@ footer{padding:30px 0;color:var(--muted);font-size:13.5px}
 </style>
 </head>
 <body>
+
+<!-- Roistat Counter Start -->
+<script>
+(function(w, d, s, h, id) {
+    w.roistatProjectId = id; w.roistatHost = h; w.roistatPage = d.location.href; w.roistatReferrer = d.referrer;
+    var p = d.location.protocol == "https:" ? "https://" : "http://";
+    var u = /^.*roistat_visit=[^;]+(.*)?$/.test(d.cookie) ? "/dist/module.js" : "/api/site/1.0/"+id+"/init?referrer="+encodeURIComponent(d.location.href);
+    var js = d.createElement(s); js.charset="UTF-8"; js.async = 1; js.src = p+h+u; var js2 = d.getElementsByTagName(s)[0]; js2.parentNode.insertBefore(js, js2);
+})(window, document, 'script', 'cloud.roistat.com', 'c15b57104a055e5a245663cbabc89ca9');
+</script>
+<!-- Roistat Counter End -->
+  
 <header><div class="wrap">
 <div class="logo mono">Java<span>.</span>SE <span>/</span> Stepik</div>
 <nav><a href="#for">Для кого</a><a href="#program">Программа</a><a href="#quiz">Вопрос с интервью</a><a href="#compare">Сравнение</a><a href="#faq">FAQ</a></nav>
